@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/07 14:53:59 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/15 14:56:15 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/15 20:01:29 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,9 +64,21 @@ void	ft_come_back(t_stack **stack_a, t_stack **stack_b)
 	t_stack	*tmp;
 	t_stack	*max;
 
-	while (1)
+	node = (*stack_b);
+	max = ft_max(node);
+	while (3 != ft_lenn(*stack_b))
 	{
-		ft_max;
+		if (*stack_b == max)
+		{
+			ft_push_pa(stack_b, stack_a);
+			tmp = (*stack_a)->next;
+			if ((*stack_a)->value > tmp->value)
+				ft_swap_sa(stack_a);
+			node = (*stack_b);
+			max = ft_max(node);
+		}
+		else
+			ft_rb(stack_b);
 	}
 }
 
@@ -86,15 +98,15 @@ void	ft_algo(t_stack **stack_a)
 		else if (ft_is_ready(stack_a))
 			ft_push_pb(stack_a, &stack_b);
 	}
-	// while (1)
-	// {
-	// 	if (ft_lenn(stack_b) == 3)
-	// 		ft_sort_thre(&stack_b);
-	// 	if (ft_ready(&stack_b))
-	// 		ft_push_pa(&stack_b, stack_a);
-	// 	if (stack_b == NULL)
-	// 		break ;
-	// }
+	ft_come_back(stack_a, &stack_b);
+	while (stack_b != NULL)
+	{
+		if (ft_lenn(stack_b) == 3)
+			ft_sort_thre(&stack_b);
+		ft_push_pa(&stack_b, stack_a);
+		if (stack_b == NULL)
+			break ;
+	}
 	
-	ft_print(*stack_a);
+	// ft_print(*stack_a);
 }

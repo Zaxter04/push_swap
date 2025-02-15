@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:21:07 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/15 15:00:13 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/15 15:42:02 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,12 +67,16 @@ t_stack	*ft_last(t_stack *stack)
 
 
 
-void	ft_max(t_stack *stack)
+t_stack	*ft_max(t_stack *stack)
 {
 	t_stack	*max;
 
-	while ()
+	max = stack;
+	while (stack->next != NULL)
 	{
-		
+		stack = stack->next;
+		if (max->value < stack->value)
+			max = stack;
 	}
+	return (max);
 }
