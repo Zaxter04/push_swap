@@ -1,0 +1,52 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   push_swap.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/02/03 11:22:34 by zasoulai          #+#    #+#             */
+/*   Updated: 2025/02/15 10:18:57 by zasoulai         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#ifndef PUSH_SWAP_H
+#define PUSH_SWAP_H
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+
+typedef struct	stack{
+	long	value;
+	struct stack	*next;
+}	t_stack;
+
+int 	main(int ac, char **av);
+void 	ft_push_swap(char **str, int n);
+long	ft_atoi(const char *str);
+t_stack	*ft_add_new(long valur);
+void	ft_add_node(t_stack **stacks, t_stack *node);
+void	ft_print(t_stack *stack);////////?
+void	ft_swap_sa(t_stack **stack_a);
+void	ft_swap_sb(t_stack **stack_b);
+char	**ft_split(char const *s , char c);
+void	ft_in_beginning(t_stack **stack);
+int		ft_is_valide(char **av);
+int		ft_is_duplicate(char **av);
+int		ft_lenn(t_stack	*stack);
+size_t	ft_strlen(const char *str);
+size_t	ft_strlcpy(char *dest, const char *src, size_t size);
+void	ft_algo(t_stack **stack_a);
+int		ft_ready(t_stack **stack_b);
+int		ft_is_ready(t_stack **stack_a);
+void	ft_swap_ss(t_stack **stack_a, t_stack **stack_b);
+void	ft_rra(t_stack **stack_a);
+void	ft_rrb(t_stack **stack_b);
+t_stack	*ft_last(t_stack *stack);
+void    ft_sort_three(t_stack **stack);
+void	ft_sort_thre(t_stack **stack);
+void	ft_push_pa(t_stack **stack_b, t_stack **stack_a);
+void	ft_push_pb(t_stack **stack_a, t_stack **stack_b);
+
+#endif
