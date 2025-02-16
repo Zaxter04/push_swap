@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/05 10:02:43 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/15 10:22:11 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/16 08:24:14 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -148,7 +148,7 @@ static char	*ft_dup(const char *s, char c)
 	return (str);
 }
 
-static char	**ft_free_split(char **ptr, size_t i)
+char	**ft_free_split(char **ptr, size_t i)
 {
 	while (i > 0)
 		free(ptr[--i]);

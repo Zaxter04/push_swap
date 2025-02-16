@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/01 11:07:23 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/15 10:05:44 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/16 10:54:32 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,18 @@ void ft_push_swap(char **allo, int n)
 	}
 	ft_algo(&stack_a);
 }
+void	ft_free_stack(t_stack *stack)
+{
+	t_stack	*tmp;
 
+	while (stack)
+	{
+		tmp = stack;
+		stack = stack->next;
+		free(tmp);
+	}
+	
+}
 int main(int ac, char **av)
 {
 	if (ac > 1)
@@ -52,5 +63,6 @@ int main(int ac, char **av)
 	}
 	else
 		write(1,"\n",1);
+
 	return (0);
 }

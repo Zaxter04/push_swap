@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:22:34 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/15 19:47:32 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/16 11:24:56 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,5 +50,8 @@ void	ft_push_pa(t_stack **stack_b, t_stack **stack_a);
 void	ft_push_pb(t_stack **stack_a, t_stack **stack_b);
 t_stack	*ft_max(t_stack *stack);
 void	ft_rb(t_stack **stack_b);
+char	**ft_free_split(char **ptr, size_t i);
+void	ft_free_stack(t_stack *stack);
+void	ft_finish(t_stack **stack_a, t_stack **stack_b);
 
 #endif
