@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/15 10:16:25 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/16 16:43:27 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,18 @@
 
 int	ft_is_valide(char **av)
 {
-	int	i;
-	int	n;
-	int	j;
-	char **allo;
+	int		i;
+	int		n;
+	int		j;
+	char	**allo;
 	long	data;
 
 	i = 0;
 	while(av[i])
 	{
 		allo = ft_split(av[i], ' ');
+		if (!ft_is_duplicate(allo))
+			return (0);
 		j = 0;
 		n = 0;
 		while(allo[n])
@@ -33,6 +35,7 @@ int	ft_is_valide(char **av)
 				return 0;
 			n++;
 		}
+		// ft_free_split(allo, n);
 		i++;
 	}
 	return (1);

@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/07 14:53:59 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/16 13:02:25 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/16 16:15:20 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,28 +35,6 @@ int	ft_is_ready(t_stack **stack_a)
 	return (1);
 }
 
-// int	ft_ready(t_stack **stack_b)
-// {
-// 	t_stack	*node;
-// 	t_stack	*tmp;
-	
-// 	node = (*stack_b)->next;
-// 	tmp = ft_last(*stack_b);
-// 	while (1)
-// 	{
-// 		if ((*stack_b)->next == NULL)
-// 			break ;
-// 		node = (*stack_b)->next;
-// 		tmp = ft_last(*stack_b);
-// 		if ((*stack_b)->value < node->value)
-// 			ft_swap_sb(stack_b);
-// 		if ((*stack_b)->value < tmp->value)
-// 			ft_rrb(stack_b);
-// 		else
-// 			break ;
-// 	}
-// 	return (1);
-// }
 
 int	ft_before_or_after(t_stack **stack_b, t_stack *max)
 {
@@ -85,6 +63,8 @@ void	ft_come_back(t_stack **stack_a, t_stack **stack_b)
 	t_stack	*tmp;
 	t_stack	*max;	
 
+	if (*stack_b == NULL)
+		return ;
 	node = (*stack_b);
 	max = ft_max(node);
 	while (3 < ft_lenn(*stack_b))
@@ -141,6 +121,8 @@ void	ft_finish(t_stack **stack_a, t_stack **stack_b)
 {
 	t_stack	*tmp;
 
+	if (*stack_b == NULL)
+		return ;
 	while (1)
 	{
 		if ((*stack_b)->next == NULL)
@@ -159,4 +141,5 @@ void	ft_finish(t_stack **stack_a, t_stack **stack_b)
 		if ((*stack_a)->value > tmp->value)
 			ft_swap_sa(stack_a);
 	}
+	// ft_free_stack(*stack_a);
 }

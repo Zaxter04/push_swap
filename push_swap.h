@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:22:34 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/16 11:24:56 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/16 16:03:47 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,6 @@ int		ft_lenn(t_stack	*stack);
 size_t	ft_strlen(const char *str);
 size_t	ft_strlcpy(char *dest, const char *src, size_t size);
 void	ft_algo(t_stack **stack_a);
-int		ft_ready(t_stack **stack_b);
 int		ft_is_ready(t_stack **stack_a);
 void	ft_swap_ss(t_stack **stack_a, t_stack **stack_b);
 void	ft_rra(t_stack **stack_a);
