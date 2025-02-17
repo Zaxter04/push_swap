@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:22:34 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/16 16:03:47 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/17 20:01:32 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@
 
 typedef struct	stack{
 	long	value;
+	int		rank;
 	struct stack	*next;
 }	t_stack;
 
@@ -52,5 +53,7 @@ void	ft_rb(t_stack **stack_b);
 char	**ft_free_split(char **ptr, size_t i);
 void	ft_free_stack(t_stack *stack);
 void	ft_finish(t_stack **stack_a, t_stack **stack_b);
+void	ft_ranck(t_stack **stack_a);
+int     ft_ready(t_stack **stack_b);
 
 #endif
