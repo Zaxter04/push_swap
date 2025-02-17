@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/07 14:53:59 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/16 16:15:20 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/17 15:04:23 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -104,17 +104,17 @@ void	ft_algo(t_stack **stack_a)
 			break ;
 	}
 	ft_come_back(stack_a, &stack_b);
-	while (3 <= ft_lenn(stack_b))
-	{
-		if (stack_b->next == NULL)
-			break ;
-		if (ft_lenn(stack_b) == 3)
-			ft_sort_thre(&stack_b);
-		ft_push_pa(&stack_b, stack_a);
-	}
+	// while (3 <= ft_lenn(stack_b))
+	// {
+	// 	if (stack_b->next == NULL)
+	// 		break ;
+	// 	if (ft_lenn(stack_b) == 3)
+	// 		ft_sort_thre(&stack_b);
+	// 	ft_push_pa(&stack_b, stack_a);
+	// }
 	if (3 > ft_lenn(stack_b))
 		ft_finish(stack_a, &stack_b);
-	ft_print(*stack_a);
+	// ft_print(*stack_a);
 }
 
 void	ft_finish(t_stack **stack_a, t_stack **stack_b)
