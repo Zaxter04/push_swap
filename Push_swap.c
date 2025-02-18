@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/01 11:07:23 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/17 19:56:49 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/18 09:09:54 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ void ft_push_swap(char **allo, int n)
 		// ft_free_split(str, i);
 		j++;
 	}
-	// ft_ranck(stack_a);
+	ft_ranck(&stack_a);
 	ft_algo(&stack_a);
 }
 void	ft_free_stack(t_stack *stack)

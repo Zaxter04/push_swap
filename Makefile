@@ -1,4 +1,4 @@
-NAME = push_swap
+NAME = 
 
 SRC = 
 OBJ = $(SRC:.c=.o)

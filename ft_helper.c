@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:21:07 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/17 19:56:42 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/18 11:00:26 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -80,26 +80,29 @@ t_stack	*ft_max(t_stack *stack)
 }
 
 
-// void	ft_ranck(t_stack **stack_a)
-// {
-// 	t_stack	*node;
-// 	t_stack	*tmp;
-// 	int n;
+void	ft_ranck(t_stack **stack_a)
+{
+	t_stack	*node;
+	t_stack	*tmp;
+	int n;
 
-// 	n = 0;
-// 	node = (*stack_a);
-// 	while(node)
-// 	{
-// 		tmp = (*stack_a);
-// 		n = 1;
-// 		while (tmp)
-// 		{
-// 			if (node->value > tmp->value)
-// 				n++;
-// 			tmp = tmp->next;
-// 		}
-// 		node->rank = n;
-// 		node = node->next;
-// 	}
-// 	ft_algo(stack_a);
-// }
+	n = 0;
+	node = (*stack_a);
+	while(node)
+	{
+		tmp = (*stack_a);
+		n = 0;
+		while (tmp)
+		{
+			if (node->value < tmp->value)
+				n++;
+			tmp = tmp->next;
+		}
+		node->rank = n;
+		node = node->next;
+	}
+	// ft_algo(stack_a);
+}
+
+
+
