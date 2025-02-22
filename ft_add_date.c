@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:12:59 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/18 09:07:22 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/22 09:40:02 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,31 +44,6 @@ void	ft_add_node(t_stack **stacks, t_stack *node)
 		}
 		stack = stack->next;
 	}
-}
-
-void	ft_in_beginning(t_stack **stack)
-{
-	t_stack	*node;
-	t_stack	*tmp;
-	t_stack	*allo;
-
-	node = *stack;
-	while (1)
-	{
-		if (node)
-		{
-			allo = node->next;
-			if (allo->next == NULL)
-			{
-				tmp = allo;
-				node->next = NULL;
-				break ;
-			}
-		}
-		node = node->next;
-	}
-	tmp->next = *stack;
-	*stack = tmp;
 }
 
 int	ft_lenn(t_stack	*stack)

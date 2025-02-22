@@ -86,7 +86,8 @@
 // // 		}
 // // 		if (ft_before_or_after(stack_b, max))
 // // 			ft_rb(stack_b);
-// // 		else
+// // 		else203
+
 // // 			ft_rrb(stack_b);
 // // 	}
 // // }

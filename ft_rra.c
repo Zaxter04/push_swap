@@ -6,17 +6,17 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/10 15:23:11 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/14 11:43:29 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/22 09:42:42 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	ft_rra(t_stack **stack_a)
-{
-	ft_in_beginning(stack_a);
-	write(1, "rra\n", 4);
-}
+// void	ft_rra(t_stack **stack_a)
+// {
+// 	ft_in_beginning(stack_a);
+// 	write(1, "rra\n", 4);
+// }
 
 
 // int main()

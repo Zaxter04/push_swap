@@ -6,11 +6,39 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/11 09:56:20 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/14 11:32:29 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/22 11:23:21 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+void	ft_in_beginning(t_stack **stack)
+{
+	t_stack	*node;
+	t_stack	*tmp;
+	t_stack	*allo;
+
+	if (ft_lenn(*stack) == 1)
+		return ;
+	node = *stack;
+	tmp = *stack;
+	while (1)
+	{
+		if (node)
+		{
+			allo = node->next;
+			if (allo->next == NULL)
+			{
+				tmp = allo;
+				node->next = NULL;
+				break ;
+			}
+		}
+		node = node->next;
+	}
+	tmp->next = *stack;
+	*stack = tmp;
+}
 
 void	ft_rrr(t_stack **stack_a, t_stack **stack_b)
 {
@@ -19,4 +47,14 @@ void	ft_rrr(t_stack **stack_a, t_stack **stack_b)
 	write(1, "rrr\n", 4);
 }
 
+void	ft_rra(t_stack **stack_a)
+{
+	ft_in_beginning(stack_a);
+	write(1, "rra\n", 4);
+}
 
+void	ft_rrb(t_stack **stack_b)
+{
+	ft_in_beginning(stack_b);
+	write(1, "rrb\n", 4);
+}

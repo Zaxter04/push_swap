@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/07 17:30:04 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/16 09:41:54 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/21 16:43:34 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,8 @@ void	ft_push_pa(t_stack **stack_b, t_stack **stack_a)
 	if ((*stack_b)->next == NULL)
 	{
 		node = *stack_b;
+		// tmp = (*stack_b)->next;
+		// *stack_b = tmp;
 		node->next = *stack_a;
 		*stack_a = node;
 	}
