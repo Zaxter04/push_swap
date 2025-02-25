@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/07 18:06:29 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/14 17:06:13 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/23 13:32:42 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,28 +24,3 @@ void	ft_rb(t_stack **stack_b)
 	*stack_b = tmp;
 	write(1, "rb\n", 3);
 }
-
-
-
-
-// int main()
-// {
-// 	t_stack *stack;
-// 	t_stack *node;
-// 	t_stack *allo;
-// 	t_stack *tmp;
-
-// 	stack = ft_add_new(1337);
-// 	node = ft_add_new(42);
-// 	tmp = ft_add_new(2004);
-// 	allo = ft_add_new(25);
-// 	ft_add_node(stack, node);
-// 	ft_add_node(stack, tmp);
-// 	ft_add_node(stack, allo);
-	
-// 	ft_rb(&stack);
-	
-// 	ft_print(stack);	
-// 	return 0;
-// }
-

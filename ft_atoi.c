@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/01 11:07:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/15 09:18:26 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/24 10:41:14 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,6 +34,8 @@ long	ft_atoi(const char *str)
 		if (!(str[i] >= '0' && str[i] <= '9'))
 			return (21474836489);
 		res = (res * 10) + str[i] - 48;
+		if (res < -2147483648 || res > 2147483647)
+			return (21474836489);
 		i++;
 	}
 	return (res * sig);

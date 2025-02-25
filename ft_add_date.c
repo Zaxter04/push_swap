@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:12:59 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/22 09:40:02 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/24 08:41:04 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,11 +65,11 @@ void ft_print(t_stack *stack)
 {
 	while (1)
 	{
+		if (stack->next == NULL)
+			break ;
 		printf("allo rank = {%d}",stack->rank);
 		printf("allo num :%li\n",stack->value);
 		stack = stack->next;
-		if (stack->next == NULL)
-			break ;
 	}
 	printf("allo rank = {%d}",stack->rank);
 	printf("allo num :%li\n",stack->value);

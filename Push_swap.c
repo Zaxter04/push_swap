@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/01 11:07:23 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/21 08:23:25 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/25 14:52:37 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,11 +36,10 @@ void ft_push_swap(char **allo, int n)
 			ft_add_node(&stack_a, node);
 			i++;
 		}
-		// ft_free_split(str, i);
 		j++;
 	}
-	ft_ranck(&stack_a);
-	ft_algo(&stack_a);
+	ft_is_duplicate(&stack_a);
+	// ft_algo(&stack_a);
 }
 void	ft_free_stack(t_stack *stack)
 {
@@ -52,7 +51,6 @@ void	ft_free_stack(t_stack *stack)
 		stack = stack->next;
 		free(tmp);
 	}
-	// free(stack);
 }
 int main(int ac, char **av)
 {
@@ -61,7 +59,7 @@ int main(int ac, char **av)
 		if (ft_is_valide(av + 1))
 			ft_push_swap(av + 1, ac);
 		else
-			write(1, "ERORRO\n", 7);
+			write(1, "Error\n", 7);
 	}
 	else
 		write(1,"\n",1);
