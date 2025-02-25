@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:22:34 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/25 15:18:21 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/25 18:01:59 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,7 +52,6 @@ void	ft_rb(t_stack **stack_b);
 void	ft_ra(t_stack **stack_a);
 char	**ft_free_split(char **ptr, size_t i);
 void	ft_free_stack(t_stack *stack);
-void	ft_finish(t_stack **stack_a, t_stack **stack_b);
 void	ft_ranck(t_stack **stack_a);
 t_stack	*ft_trgit(t_stack **stack_a, t_stack *stack_b);
 int		ft_before_or_after(t_stack **stack_a, t_stack *max);
@@ -61,14 +60,12 @@ void	ft_rrr(t_stack **stack_a, t_stack **stack_b);
 void	ft_min(t_stack **stack_a);
 void	ft_is_duplicate(t_stack **stack_a);
 void	ft_print(t_stack *stack);////////?
-void	ft_move(t_stack **stack_a, t_stack **stack_b, t_stack *gol, t_stack *node);
 int		ft_index(t_stack	**stack);
-t_stack	*ft_min_cost(t_stack **stack_a, t_stack **stack_b);
 void	ft_cost(t_stack **stack);
 void	ft_move_to_top(t_stack **stack_a, t_stack *gol);
 void	ft_cost(t_stack **stack);
-// void	ft_my_targit(t_stack **stack_a, t_stack **stack_b);
+void	ft_my_targit(t_stack **stack_a, t_stack **stack_b);
 void	ft_move_to_top_b(t_stack **stack_b, t_stack *gol);
-t_stack	*ft_my_targit(t_stack **stack_a, t_stack **stack_b);
+void	ft_my_targit(t_stack **stack_a, t_stack **stack_b);
 
 #endif

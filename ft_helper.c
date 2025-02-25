@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:21:07 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/25 15:36:45 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/25 18:04:11 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -141,7 +141,7 @@ t_stack	*ft_trgit(t_stack **stack, t_stack *stack_b)
 		return NULL;
 	tmp = *stack;
 	node = *stack;
-	max = tmp;//////
+	max = tmp;
 	max = ft_max(*stack);
 	gol = max;
 	while (1)
@@ -158,17 +158,19 @@ t_stack	*ft_trgit(t_stack **stack, t_stack *stack_b)
 	return (gol);
 }
 
-int	ft_index(t_stack	**stack)
+int	ft_index(t_stack	**stack_a)
 {
+	t_stack *stack;
 	int	i;
 
-	i = 1;
-	while (*stack)
+	i = 0;
+	stack = *stack_a;
+	while (stack)
 	{
-		if (*stack == NULL)
+		if (stack == NULL)
 			break ;
-		(*stack)->index = i;
-		*stack = (*stack)->next;
+		stack->index = i;
+		stack = stack->next;
 		i++;
 	}
 	return (i);
@@ -194,7 +196,7 @@ void	ft_cost(t_stack **stack)
 	}
 }
 
-t_stack	*ft_my_targit(t_stack **stack_a, t_stack **stack_b)
+void	ft_my_targit(t_stack **stack_a, t_stack **stack_b)
 {
 	t_stack *node;
 	t_stack *allo;
@@ -224,9 +226,5 @@ t_stack	*ft_my_targit(t_stack **stack_a, t_stack **stack_b)
 		node = node->next;
 	}
 	ft_move_to_top_b(stack_b, top);
-	printf("%ld \n",top->value);
-	printf("%ld \n",tmp->value);
-	read(0,&min_cost,1);
 	ft_move_to_top(stack_a, tmp);
-	return (tmp);
 }

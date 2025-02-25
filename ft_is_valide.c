@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/24 10:52:13 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/25 17:15:01 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,10 +60,6 @@ void	ft_is_duplicate(t_stack **stack_a)
 	}
 	ft_algo(stack_a);
 }
-
-
-
-
 
 size_t	ft_strlen(const char *str)
 {
