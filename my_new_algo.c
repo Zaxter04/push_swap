@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/18 17:54:17 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/25 18:01:28 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/25 20:00:55 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int	ft_before_or_after(t_stack **stack_a, t_stack *max)
 	node = *stack_a;
 	n = ft_lenn(node) / 2;
 	i = 0;
-	while (i <= n)
+	while (i < n)
 	{
 		if (node == max)
 			return (1);
