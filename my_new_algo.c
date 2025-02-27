@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/18 17:54:17 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/25 20:00:55 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/27 14:13:42 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,12 +59,6 @@ void	ft_move_to_top_b(t_stack **stack_b, t_stack *gol)
 
 void	ft_come_back(t_stack **stack_a, t_stack **stack_b)
 {
-	t_stack	*node;
-	t_stack	*tmp;
-	t_stack	*gol;
-
-	if (*stack_b == NULL)
-		return ;
 	while (1)
 	{
 		if (*stack_b == NULL)

@@ -6,52 +6,54 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/01 11:07:23 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/25 14:52:37 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/27 11:48:39 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void ft_push_swap(char **allo, int n)
+int	ft_stack(t_stack **stack_a, char *str)
 {
-	long	data;
-	char	**str;
-	int		i;
-	int		j;
-	t_stack	*stack_a;
 	t_stack	*node;
+	long	data;
+
+	node = NULL;
+	data = ft_atoi(str);
+	if (data < -2147483648 || data > 2147483647)
+		return (0);
+	node = ft_add_new(data);
+	if (node == NULL)
+		return (0);
+	ft_add_node(stack_a, node);
+	return (1);
+}
+
+void	ft_push_swap(char **allo, int n)
+{
+	t_stack	*stack_a;
+	char	**str;
+	int		j;
+	int		i;
 
 	stack_a = NULL;
 	j = 0;
 	while(allo[j] && j < n)
 	{
 		str = ft_split(allo[j], ' ');
+		if (str == NULL)
+			return ;
 		i = 0;
 		while (str[i])
 		{
-			data = ft_atoi(str[i]);
-			if (data < -2147483648 || data > 2147483647)
+			if (!ft_stack(&stack_a,str[i]))
 				return ;
-			node = ft_add_new(data);
-			ft_add_node(&stack_a, node);
 			i++;
 		}
 		j++;
 	}
 	ft_is_duplicate(&stack_a);
-	// ft_algo(&stack_a);
 }
-void	ft_free_stack(t_stack *stack)
-{
-	t_stack	*tmp;
 
-	while (stack)
-	{
-		tmp = stack;
-		stack = stack->next;
-		free(tmp);
-	}
-}
 int main(int ac, char **av)
 {
 	if (ac > 1)
@@ -59,7 +61,7 @@ int main(int ac, char **av)
 		if (ft_is_valide(av + 1))
 			ft_push_swap(av + 1, ac);
 		else
-			write(1, "Error\n", 7);
+			write(2, "Error\n", 7);
 	}
 	else
 		write(1,"\n",1);

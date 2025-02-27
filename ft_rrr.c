@@ -6,13 +6,13 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/11 09:56:20 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/22 11:23:21 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/27 11:20:25 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	ft_in_beginning(t_stack **stack)
+static void	ft_in_beginning(t_stack **stack)
 {
 	t_stack	*node;
 	t_stack	*tmp;
