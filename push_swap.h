@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:22:34 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 15:05:57 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/27 15:30:48 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,14 +28,13 @@ typedef struct	stack{
 t_stack	*ft_add_new(long valur);
 t_stack	*ft_last(t_stack *stack);
 t_stack	*ft_max(t_stack *stack);
-t_stack	*ft_trgit(t_stack **stack_a, t_stack *stack_b);
+t_stack	*ft_target(t_stack **stack_a, t_stack *stack_b);
 size_t	ft_strlcpy(char *dest, const char *src, size_t size);
 size_t	ft_strlen(const char *str);
 void 	ft_push_swap(char **str, int n);
 void	ft_add_node(t_stack **stacks, t_stack *node);
 void	ft_swap_sa(t_stack **stack_a);
 void	ft_swap_sb(t_stack **stack_b);
-// void	ft_in_beginning(t_stac	k **stack);//////
 void	ft_algo(t_stack **stack_a);
 void	ft_swap_ss(t_stack **stack_a, t_stack **stack_b);
 void	ft_rra(t_stack **stack_a);
@@ -55,8 +54,7 @@ void	ft_min(t_stack **stack_a);
 void	ft_is_duplicate(t_stack **stack_a);
 void	ft_cost(t_stack **stack);
 void	ft_move_to_top_b(t_stack **stack_b, t_stack *gol);
-void	ft_my_targit(t_stack **stack_a, t_stack **stack_b);
-void	ft_my_targit(t_stack **stack_a, t_stack **stack_b);
+void	ft_my_target(t_stack **stack_a, t_stack **stack_b);
 void	ft_cost(t_stack **stack);
 char	**ft_split(char const *s , char c);
 int 	main(int ac, char **av);

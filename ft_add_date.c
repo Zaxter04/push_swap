@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:12:59 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 11:39:17 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/27 15:35:41 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,24 +14,24 @@
 
 t_stack	*ft_add_new(long data)
 {
-	t_stack *allo;
+	t_stack *new_node;
 
-	allo = malloc(sizeof(t_stack));
-	if (allo == NULL)
+	new_node = malloc(sizeof(t_stack));
+	if (new_node == NULL)
 		return (NULL);
-	allo->value = data;
-	allo->next = NULL;
-	return (allo);
+	new_node->value = data;
+	new_node->next = NULL;
+	return (new_node);
 }
 
-void	ft_add_node(t_stack **stacks, t_stack *node)
+void	ft_add_node(t_stack **stack_a, t_stack *node)
 {
 	t_stack	*stack;
 
-	stack = *stacks;
-	if (*stacks == NULL)
+	stack = *stack_a;
+	if (*stack_a == NULL)
 	{
-		*stacks = node;
+		*stack_a = node;
 		return ;
 	}
 	while(1)
@@ -71,19 +71,4 @@ void	ft_free_stack(t_stack *stack)
 		stack = stack->next;
 		free(tmp);
 	}
-}
-
-void ft_print(t_stack *stack)
-{
-	ft_ranck(&stack);
-	while (1)
-	{
-		if (stack->next == NULL)
-			break ;
-		printf("allo rank = {%d}",stack->rank);
-		printf("allo num :%li\n",stack->value);
-		stack = stack->next;
-	}
-	printf("allo rank = {%d}",stack->rank);
-	printf("allo num :%li\n",stack->value);
 }

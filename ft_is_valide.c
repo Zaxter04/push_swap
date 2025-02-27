@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 15:06:26 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/27 15:46:13 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,19 +16,19 @@ int	ft_is_valide(char **av)
 {
 	int		i;
 	int		n;
-	char	**allo;
+	char	**str;
 	long	data;
 
 	i = 0;
 	while(av[i])
 	{
-		allo = ft_split(av[i], ' ');
-		if (allo[0] == NULL)
+		str = ft_split(av[i], ' ');
+		if (str[0] == NULL)
 			return 0;
 		n = 0;
-		while(allo[n])
+		while(str[n])
 		{
-			data = ft_atoi(allo[n]);
+			data = ft_atoi(str[n]);
 			if (data < -2147483648 || data > 2147483647)
 				return 0;
 			n++;
@@ -89,9 +89,7 @@ size_t	ft_strlen(const char *str)
 
 	i = 0;
 	while (str[i])
-	{
 		i++;
-	}
 	return (i);
 }
 

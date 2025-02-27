@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/18 17:54:17 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 14:13:42 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/27 15:30:38 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,7 +63,7 @@ void	ft_come_back(t_stack **stack_a, t_stack **stack_b)
 	{
 		if (*stack_b == NULL)
 			break ;
-		ft_my_targit(stack_a, stack_b);
+		ft_my_target(stack_a, stack_b);
 		ft_push_pa(stack_b, stack_a);
 	}
 }
