@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/01 11:07:23 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 11:48:39 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/27 19:35:53 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,8 +63,5 @@ int main(int ac, char **av)
 		else
 			write(2, "Error\n", 7);
 	}
-	else
-		write(1,"\n",1);
-
 	return (0);
 }
