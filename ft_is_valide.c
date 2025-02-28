@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 15:46:13 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/28 10:35:09 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,22 +22,22 @@ int	ft_is_valide(char **av)
 	i = 0;
 	while(av[i])
 	{
-		str = ft_split(av[i], ' ');
-		if (str[0] == NULL)
-			return 0;
 		n = 0;
+		str = ft_split(av[i], ' ');
+		if (str[n] == NULL)
+			return (ft_free(str),0);
 		while(str[n])
 		{
 			data = ft_atoi(str[n]);
 			if (data < -2147483648 || data > 2147483647)
-				return 0;
+				return (ft_free(str),0);
 			n++;
 		}
+		ft_free(str);
 		i++;
 	}
 	return (1);
 }
-
 
 int	ft_sort(t_stack **stack_a)
 {
@@ -56,7 +56,6 @@ int	ft_sort(t_stack **stack_a)
 	}
 	return (1);
 }
-
 
 void	ft_is_duplicate(t_stack **stack_a)
 {
@@ -81,35 +80,4 @@ void	ft_is_duplicate(t_stack **stack_a)
 	if (ft_sort(stack_a))
 		return ;
 	ft_algo(stack_a);
-}
-
-size_t	ft_strlen(const char *str)
-{
-	size_t	i;
-
-	i = 0;
-	while (str[i])
-		i++;
-	return (i);
-}
-
-size_t	ft_strlcpy(char *dest, const char *src, size_t size)
-{
-	size_t	i;
-	size_t	len;
-
-	len = ft_strlen(src);
-	if (size == 0)
-		return (len);
-	i = 0;
-	if (len > 0)
-	{
-		while (src[i] && i < size - 1)
-		{
-			dest[i] = src[i];
-			i++;
-		}
-	}
-	dest[i] = '\0';
-	return (len);
 }
