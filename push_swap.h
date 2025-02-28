@@ -6,14 +6,13 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:22:34 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 10:31:28 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/28 14:48:30 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 #define PUSH_SWAP_H
 
-#include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
 

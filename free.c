@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/28 09:29:30 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 10:30:59 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/28 14:34:32 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,18 +35,6 @@ char	**ft_free(char **ptr)
 	}
 	free(ptr);
 	return (NULL);
-}
-
-void ft_exit(t_stack **stack)
-{
-    t_stack *node;
-
-    node = *stack;
-    while (node)
-    {
-        free(node);
-        node = node->next;
-    }
 }
 
 size_t	ft_strlen(const char *str)

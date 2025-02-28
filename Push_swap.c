@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/01 11:07:23 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 10:35:06 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/02/28 10:45:18 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,6 @@ int	ft_stack(t_stack **stack_a, char *str)
 	if (node == NULL)
 		return (0);
 	ft_add_node(stack_a, node);
-	// free (node);
 	return (1);
 }
 
