@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 11:32:03 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 17:13:28 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,12 +24,12 @@ int	ft_is_valid(char **av)
 	{
 		n = 0;
 		str = ft_split(av[i], ' ');
-		if (str[n] == NULL)
+		if (str == NULL)
 			return (ft_free(str), 0);
 		while (str[n])
 		{
 			data = ft_atoi(str[n]);
-			if (data < -2147483648 || data > 2147483647)
+			if (data > 2147483647)
 				return (ft_free(str), 0);
 			n++;
 		}

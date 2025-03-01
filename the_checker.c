@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/27 04:48:44 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 10:37:40 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 17:05:46 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int	ft_stack(t_stack **stack_a, char *str)
 
 	node = NULL;
 	data = ft_atoi(str);
-	if (data < -2147483648 || data > 2147483647)
+	if (data > 2147483647)
 		return (0);
 	node = ft_add_new(data);
 	if (node == NULL)

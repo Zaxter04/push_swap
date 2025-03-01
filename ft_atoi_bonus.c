@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/28 14:49:23 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 13:40:55 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 16:57:53 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ static int	skipe_spaces(char *str)
 	int	i;
 
 	i = 0;
-	while ((str[i] >= 9 && str[i] <= 13) || str[i] == 32)
+	while (str[i] == 32)
 		i++;
 	return (i);
 }

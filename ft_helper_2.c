@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/27 11:06:56 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 15:39:19 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 17:01:42 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 t_stack	*ft_target(t_stack **stack, t_stack *stack_b)
 {
 	t_stack	*tmp;
-	t_stack	*goal;
 	t_stack	*max;
 	t_stack	*node;
 
@@ -25,16 +24,12 @@ t_stack	*ft_target(t_stack **stack, t_stack *stack_b)
 	node = *stack;
 	max = tmp;
 	max = ft_max(*stack);
-	goal = max;
 	while (1)
 	{
 		if (node == NULL)
 			break ;
 		if (node->value > stack_b->value && node->value < max->value)
-		{
 			max = node;
-			goal = node;
-		}
 		node = node->next;
 	}
 	return (goal);
