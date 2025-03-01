@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/27 04:48:44 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 15:28:04 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 07:57:40 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,7 +60,7 @@ int main(int ac, char **av)
 {
 	if (ac > 1)
 	{
-		if (ft_is_valide(av + 1))
+		if (ft_is_valid(av + 1))
 			ft_push_swap(av + 1, ac);
 		else
 			write(2, "Error\n", 7);

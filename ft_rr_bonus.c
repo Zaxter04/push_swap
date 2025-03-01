@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/28 14:54:05 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 14:54:18 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 09:05:23 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,17 +29,14 @@ void    ft_rr(t_stack **stack_a, t_stack **stack_b)
 {
 	ft_rotate(stack_a);
 	ft_rotate(stack_b);
-	write(1, "rr\n", 3);
 }
 
 void	ft_ra(t_stack **stack_a)
 {
 	ft_rotate(stack_a);
-	write(1, "ra\n", 3);
 }
 
 void	ft_rb(t_stack **stack_b)
 {
 	ft_rotate(stack_b);
-	write(1, "rb\n", 3);
 }

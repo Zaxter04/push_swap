@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/28 14:53:00 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 14:53:23 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 09:05:12 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,5 +22,4 @@ void	ft_push_pb(t_stack **stack_a, t_stack **stack_b)
 	*stack_a = tmp;
 	node->next = *stack_b;
 	*stack_b = node;
-	write(1, "pb\n", 3);
 }

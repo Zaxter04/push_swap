@@ -6,13 +6,13 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 15:28:08 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 08:51:07 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
 
-int	ft_is_valide(char **av)
+int	ft_is_valid(char **av)
 {
 	int		i;
 	int		n;
@@ -39,7 +39,7 @@ int	ft_is_valide(char **av)
 	return (1);
 }
 
-int	ft_sort(t_stack **stack_a)
+int	ft_sortd(t_stack **stack_a)
 {
 	t_stack	*node;
 	t_stack	*tmp;
@@ -77,5 +77,5 @@ void	ft_is_duplicate(t_stack **stack_a)
 		}
 		node = node->next;
 	}
-	ft_algo(stack_a);
+	ft_checker(stack_a);
 }
