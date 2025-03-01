@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:21:07 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 09:32:24 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 11:44:27 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,7 +51,7 @@ t_stack	*ft_max(t_stack *stack)
 
 	max = stack;
 	if (1 == ft_lenn(max))
-		return max;
+		return (max);
 	while (stack->next != NULL)
 	{
 		stack = stack->next;
@@ -65,11 +65,11 @@ void	ft_ranck(t_stack **stack_a)
 {
 	t_stack	*node;
 	t_stack	*tmp;
-	int n;
+	int		n;
 
 	n = 0;
 	node = (*stack_a);
-	while(node)
+	while (node)
 	{
 		tmp = (*stack_a);
 		n = 0;
@@ -84,10 +84,10 @@ void	ft_ranck(t_stack **stack_a)
 	}
 }
 
-void ft_min(t_stack **stack_a)
+void	ft_move_min_to_top(t_stack **stack_a)
 {
 	t_stack	*min;
-	t_stack *node;
+	t_stack	*node;
 
 	node = *stack_a;
 	min = node;
@@ -109,8 +109,3 @@ void ft_min(t_stack **stack_a)
 			ft_rra(stack_a);
 	}
 }
-
-
-
-
-

@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:12:59 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 10:15:23 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 11:42:01 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 t_stack	*ft_add_new(long data)
 {
-	t_stack *new_node;
+	t_stack	*new_node;
 
 	new_node = malloc(sizeof(t_stack));
 	if (new_node == NULL)
@@ -34,19 +34,19 @@ void	ft_add_node(t_stack **stack_a, t_stack *node)
 		*stack_a = node;
 		return ;
 	}
-	while(1)
+	while (1)
 	{
 		if (stack->next == NULL)
 		{
 			stack->next = node;
 			node->next = NULL;
-			break;
+			break ;
 		}
 		stack = stack->next;
 	}
 }
 
-int	ft_lenn(t_stack	*stack)
+int	ft_lenn(t_stack *stack)
 {
 	int	i;
 
@@ -60,4 +60,3 @@ int	ft_lenn(t_stack	*stack)
 	}
 	return (i);
 }
-

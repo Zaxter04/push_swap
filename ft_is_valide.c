@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/28 10:35:09 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 11:47:12 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,17 +20,17 @@ int	ft_is_valide(char **av)
 	long	data;
 
 	i = 0;
-	while(av[i])
+	while (av[i])
 	{
 		n = 0;
 		str = ft_split(av[i], ' ');
 		if (str[n] == NULL)
-			return (ft_free(str),0);
-		while(str[n])
+			return (ft_free(str), 0);
+		while (str[n])
 		{
 			data = ft_atoi(str[n]);
 			if (data < -2147483648 || data > 2147483647)
-				return (ft_free(str),0);
+				return (ft_free(str), 0);
 			n++;
 		}
 		ft_free(str);
@@ -39,7 +39,7 @@ int	ft_is_valide(char **av)
 	return (1);
 }
 
-int	ft_sort(t_stack **stack_a)
+int	ft_is_sort(t_stack **stack_a)
 {
 	t_stack	*node;
 	t_stack	*tmp;
@@ -59,8 +59,8 @@ int	ft_sort(t_stack **stack_a)
 
 void	ft_is_duplicate(t_stack **stack_a)
 {
-	t_stack *node;
-	t_stack *tmp;
+	t_stack	*node;
+	t_stack	*tmp;
 
 	node = *stack_a;
 	while (node->next != NULL)
@@ -77,7 +77,7 @@ void	ft_is_duplicate(t_stack **stack_a)
 		}
 		node = node->next;
 	}
-	if (ft_sort(stack_a))
+	if (ft_is_sort(stack_a))
 		return ;
 	ft_algo(stack_a);
 }

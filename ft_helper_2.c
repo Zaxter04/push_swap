@@ -15,12 +15,12 @@
 t_stack	*ft_target(t_stack **stack, t_stack *stack_b)
 {
 	t_stack	*tmp;
-	t_stack *goal;
-	t_stack *max;
+	t_stack	*goal;
+	t_stack	*max;
 	t_stack	*node;
 
 	if (stack_b == NULL)
-		return NULL;
+		return (NULL);
 	tmp = *stack;
 	node = *stack;
 	max = tmp;
@@ -78,14 +78,14 @@ void	ft_cost(t_stack **stack)
 
 void	ft_my_target(t_stack **stack_a, t_stack **stack_b)
 {
-	t_stack *node;
-	t_stack *best_target;
+	t_stack	*node;
+	t_stack	*best_target;
 	t_stack	*tmp;
 	t_stack	*top;
-	int     min_cost ;
+	int		min_cost;
 
 	min_cost = 2147483647;
-    ft_cost(stack_a);
+	ft_cost(stack_a);
 	ft_cost(stack_b);
 	node = *stack_b;
 	while (1)
@@ -104,4 +104,3 @@ void	ft_my_target(t_stack **stack_a, t_stack **stack_b)
 	ft_move_to_top_b(stack_b, top);
 	ft_move_to_top(stack_a, tmp);
 }
-

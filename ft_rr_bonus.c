@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/28 14:54:05 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 11:05:28 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 13:43:42 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 
 static void	ft_rotate(t_stack **stack_a)
 {
-
 	t_stack	*node;
 	t_stack	*tmp;
 
@@ -22,22 +21,22 @@ static void	ft_rotate(t_stack **stack_a)
 	node = *stack_a;
 	node->next = NULL;
 	ft_add_node(&tmp, node);
-	*stack_a = tmp; 
+	*stack_a = tmp;
 }
 
-void    ft_rr(t_stack **stack_a, t_stack **stack_b)
+void	ft_rr(t_stack **stack_a, t_stack **stack_b)
 {
-	if(!*stack_a && !*stack_b)
+	if (!*stack_a && !*stack_b)
 		return ;
-	if(!*stack_a)
+	if (!*stack_a)
 	{
 		ft_rotate(stack_b);
 		return ;
 	}
-	if(!*stack_b)
+	if (!*stack_b)
 	{
 		ft_rotate(stack_a);
-		return;
+		return ;
 	}
 	ft_rotate(stack_a);
 	ft_rotate(stack_b);

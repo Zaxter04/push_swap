@@ -37,7 +37,7 @@ void	ft_push_swap(char **av, int n)
 
 	stack_a = NULL;
 	j = 0;
-	while(av[j] && j < n)
+	while (av[j] && j < n)
 	{
 		str = ft_split(av[j], ' ');
 		if (str == NULL)
@@ -45,7 +45,7 @@ void	ft_push_swap(char **av, int n)
 		i = 0;
 		while (str[i])
 		{
-			if (!ft_stack(&stack_a,str[i]))
+			if (!ft_stack(&stack_a, str[i]))
 				return (ft_free_stack(stack_a));
 			i++;
 		}
@@ -56,7 +56,7 @@ void	ft_push_swap(char **av, int n)
 	ft_free_stack(stack_a);
 }
 
-int main(int ac, char **av)
+int	main(int ac, char **av)
 {
 	if (ac > 1)
 	{

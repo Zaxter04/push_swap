@@ -42,17 +42,17 @@ static void	ft_in_beginning(t_stack **stack)
 
 void	ft_rrr(t_stack **stack_a, t_stack **stack_b)
 {
-	if(!*stack_a && !*stack_b)
+	if (!*stack_a && !*stack_b)
 		return ;
-	if(!*stack_a)
+	if (!*stack_a)
 	{
 		ft_in_beginning(stack_b);
 		return ;
 	}
-	if(!*stack_b)
+	if (!*stack_b)
 	{
 		ft_in_beginning(stack_a);
-		return;
+		return ;
 	}
 	ft_in_beginning(stack_a);
 	ft_in_beginning(stack_b);

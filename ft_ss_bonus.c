@@ -14,8 +14,8 @@
 
 static void	ft_swap(t_stack **stack)
 {
-	t_stack *tmp;
-	t_stack *node;
+	t_stack	*tmp;
+	t_stack	*node;
 
 	node = (*stack);
 	tmp = (*stack)->next;

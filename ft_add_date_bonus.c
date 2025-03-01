@@ -14,7 +14,7 @@
 
 t_stack	*ft_add_new(long data)
 {
-	t_stack *new_node;
+	t_stack	*new_node;
 
 	new_node = malloc(sizeof(t_stack));
 	if (new_node == NULL)
@@ -34,13 +34,13 @@ void	ft_add_node(t_stack **stack_a, t_stack *node)
 		*stack_a = node;
 		return ;
 	}
-	while(1)
+	while (1)
 	{
 		if (stack->next == NULL)
 		{
 			stack->next = node;
 			node->next = NULL;
-			break;
+			break ;
 		}
 		stack = stack->next;
 	}

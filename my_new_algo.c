@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/18 17:54:17 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 15:30:38 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 11:34:06 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,7 +87,5 @@ void	ft_algo(t_stack **stack_a)
 			ft_ra(stack_a);
 	}
 	ft_come_back(stack_a, &stack_b);
-	ft_min(stack_a);
-	// ft_print(*stack_a);
+	ft_move_min_to_top(stack_a);
 }
-

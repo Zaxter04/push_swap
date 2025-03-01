@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/28 14:50:07 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 10:54:47 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 13:44:22 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,9 @@ void	ft_free_stack(t_stack *stack)
 
 char	**ft_free(char **ptr)
 {
-	int i = 0;
+	int	i;
+
+	i = 0;
 	while (ptr[i])
 	{
 		free(ptr[i]);
@@ -37,7 +39,7 @@ char	**ft_free(char **ptr)
 	return (NULL);
 }
 
-int	ft_lenn(t_stack	*stack)
+int	ft_lenn(t_stack *stack)
 {
 	int	i;
 

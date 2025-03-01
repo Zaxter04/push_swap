@@ -14,7 +14,7 @@
 
 char	*ft_strchr(const char *str, int x)
 {
-	size_t		i;
+	size_t	i;
 
 	if (!str)
 		return (NULL);
@@ -26,7 +26,7 @@ char	*ft_strchr(const char *str, int x)
 		i++;
 	}
 	if (str[i] == (char)x)
-		return ((char *) &str[i]);
+		return ((char *)&str[i]);
 	return (NULL);
 }
 
@@ -35,7 +35,7 @@ char	*ft_strdup(const char *s)
 	size_t	i;
 	char	*str;
 
-	str = (char *) malloc(ft_strlen(s) + 1);
+	str = (char *)malloc(ft_strlen(s) + 1);
 	if (!str)
 		return (NULL);
 	i = 0;

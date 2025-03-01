@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 08:51:07 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 11:32:03 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,17 +20,17 @@ int	ft_is_valid(char **av)
 	long	data;
 
 	i = 0;
-	while(av[i])
+	while (av[i])
 	{
 		n = 0;
 		str = ft_split(av[i], ' ');
 		if (str[n] == NULL)
-			return (ft_free(str),0);
-		while(str[n])
+			return (ft_free(str), 0);
+		while (str[n])
 		{
 			data = ft_atoi(str[n]);
 			if (data < -2147483648 || data > 2147483647)
-				return (ft_free(str),0);
+				return (ft_free(str), 0);
 			n++;
 		}
 		ft_free(str);
@@ -39,7 +39,7 @@ int	ft_is_valid(char **av)
 	return (1);
 }
 
-int	ft_sortd(t_stack **stack_a)
+int	ft_is_sort(t_stack **stack_a)
 {
 	t_stack	*node;
 	t_stack	*tmp;
@@ -59,8 +59,8 @@ int	ft_sortd(t_stack **stack_a)
 
 void	ft_is_duplicate(t_stack **stack_a)
 {
-	t_stack *node;
-	t_stack *tmp;
+	t_stack	*node;
+	t_stack	*tmp;
 
 	node = *stack_a;
 	while (node->next != NULL)

@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/07 14:50:28 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/02/27 16:21:31 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 11:49:13 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 static void	ft_swap(t_stack **stack)
 {
-	t_stack *tmp;
-	t_stack *node;
+	t_stack	*tmp;
+	t_stack	*node;
 
 	node = (*stack);
 	tmp = (*stack)->next;
@@ -33,7 +33,7 @@ void	ft_swap_sa(t_stack **stack_a)
 void	ft_swap_sb(t_stack **stack_b)
 {
 	ft_swap(stack_b);
-	write(1,"sb\n", 3);
+	write(1, "sb\n", 3);
 }
 
 void	ft_swap_ss(t_stack **stack_a, t_stack **stack_b)

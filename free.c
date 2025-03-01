@@ -27,7 +27,9 @@ void	ft_free_stack(t_stack *stack)
 
 char	**ft_free(char **ptr)
 {
-	int i = 0;
+	int	i;
+
+	i = 0;
 	while (ptr[i])
 	{
 		free(ptr[i]);
