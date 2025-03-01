@@ -6,15 +6,19 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/28 14:47:46 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 08:56:12 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 11:28:55 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_BONUS_H
 #define PUSH_SWAP_BONUS_H
 
-#include <stdlib.h>
-#include <unistd.h>
+# include <stdlib.h>
+# include <unistd.h>
+
+# ifndef BUFFER_SIZE
+#  define BUFFER_SIZE 1
+# endif
 
 typedef struct	stack{
 	long	value;
@@ -24,12 +28,19 @@ typedef struct	stack{
 	struct stack	*next;
 }	t_stack;
 
-t_stack	*ft_add_new(long valur);
-t_stack	*ft_last(t_stack *stack);
-t_stack	*ft_max(t_stack *stack);
-t_stack	*ft_target(t_stack **stack_a, t_stack *stack_b);
-size_t	ft_strlcpy(char *dest, const char *src, size_t size);
+char	*get_next_line(int fd);
+char	*ft_strchr(const char *str, int x);
+char	*ft_strdup(const char *s);
 size_t	ft_strlen(const char *str);
+char	*ft_substr(char const *s, unsigned int start, size_t len);
+char	*ft_strjoin(char const *s1, char const *s2);
+char	*ft_free_line(char *allo);
+char	*ft_next_line(int fd, char *hey, int *flag);
+
+
+t_stack	*ft_add_new(long valur);
+size_t	ft_strlcpy(char *dest, const char *src, size_t size);
+
 void 	ft_push_swap(char **av, int n);
 void	ft_add_node(t_stack **stacks, t_stack *node);
 void	ft_swap_ss(t_stack **stack_a, t_stack **stack_b);
@@ -43,31 +54,17 @@ void	ft_rrb(t_stack **stack_b);
 void    ft_rr(t_stack **stack_a, t_stack **stack_b);
 void	ft_rb(t_stack **stack_b);
 void	ft_ra(t_stack **stack_a);
-void	ft_algo(t_stack **stack_a);
-void    ft_sort_three(t_stack **stack);
 void	ft_free_stack(t_stack *stack);
-void	ft_ranck(t_stack **stack_a);
-void	ft_move_to_top(t_stack **stack_a, t_stack *gol);
-void	ft_move_to_top_b(t_stack **stack_b, t_stack *gol);
-void	ft_min(t_stack **stack_a);
 void	ft_is_duplicate(t_stack **stack_a);
-void	ft_cost(t_stack **stack);
-void	ft_my_target(t_stack **stack_a, t_stack **stack_b);
 char	**ft_split(char const *s , char c);
 int 	main(int ac, char **av);
 int		ft_is_valid(char **av);
-int		ft_lenn(t_stack	*stack);
-int		ft_before_or_after(t_stack **stack_a, t_stack *max);
-int		ft_index(t_stack	**stack);
 long	ft_atoi(char *str);
-int ft_stack(t_stack **stack_a, char *str);
-int	ft_sort(t_stack **stack_a);
+int		ft_stack(t_stack **stack_a, char *str);
+int		ft_sortd(t_stack **stack_a);
 char	**ft_free(char **ptr);
-void ft_exit(t_stack **stack);
-
-void ft_print(t_stack *stack);
-
-
-
+void	ft_exit(t_stack **stack);
+int	ft_lenn(t_stack	*stack);
+void	ft_checker(t_stack **stack_a);
 
 #endif

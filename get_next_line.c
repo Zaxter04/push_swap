@@ -6,13 +6,13 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/12/19 14:34:41 by zasoulai          #+#    #+#             */
-/*   Updated: 2024/12/30 20:08:54 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 10:39:37 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "get_next_line.h"
+#include "push_swap_bonus.h"
 
-char	*ft_wach(int fd, char *hey, int *flag)
+char	*ft_next_line(int fd, char *hey, int *flag)
 {
 	char	*buff;
 	char	*stock;
@@ -34,7 +34,7 @@ char	*ft_wach(int fd, char *hey, int *flag)
 	return (free(hey), stock);
 }
 
-char	*hadi(char *stock)
+char	*ft_free_line(char *stock)
 {
 	free(stock);
 	return (NULL);
@@ -51,7 +51,7 @@ char	*get_next_line(int fd)
 	flag = 0;
 	while (1)
 	{
-		stock = ft_wach(fd, stock, &flag);
+		stock = ft_next_line(fd, stock, &flag);
 		if (stock == NULL)
 			return (NULL);
 		new_pos = ft_strchr(stock, '\n');
@@ -62,6 +62,6 @@ char	*get_next_line(int fd)
 	tmp = stock;
 	stock = ft_substr(stock, new_pos - stock + 1, (size_t)-1);
 	if (!stock || *stock == '\0')
-		stock = hadi(stock);
+		stock = ft_free_line(stock);
 	return (free(tmp), line);
 }

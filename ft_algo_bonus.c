@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/18 17:54:17 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 09:15:50 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/01 11:17:58 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,6 +64,8 @@ void	ft_checker(t_stack **stack_a)
 		free(line);
 		line = get_next_line(0);
 	}
+	if (ft_lenn(stack_b) != 0)
+		ft_free_stack(stack_b);
 	if (ft_sortd(stack_a) && stack_b == NULL)
 		write(1, "OK\n", 3);
 	else
