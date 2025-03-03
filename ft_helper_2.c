@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/27 11:06:56 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 17:01:42 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/02 07:44:40 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ t_stack	*ft_target(t_stack **stack, t_stack *stack_b)
 			max = node;
 		node = node->next;
 	}
-	return (goal);
+	return (max);
 }
 
 int	ft_index(t_stack **stack_a)

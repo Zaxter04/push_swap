@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/09 17:40:26 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 17:13:28 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/02 09:36:23 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ int	ft_is_valid(char **av)
 	{
 		n = 0;
 		str = ft_split(av[i], ' ');
-		if (str == NULL)
+		if (str == NULL || str[n] == NULL)
 			return (ft_free(str), 0);
 		while (str[n])
 		{
@@ -70,8 +70,8 @@ void	ft_is_duplicate(t_stack **stack_a)
 		{
 			if (tmp->value == node->value)
 			{
-				write(2, "Error\n", 7);
-				return ;
+				write(2, "Error\n", 6);
+				exit (255);
 			}
 			tmp = tmp->next;
 		}

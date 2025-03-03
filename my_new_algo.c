@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/18 17:54:17 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 11:34:06 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/02 12:43:17 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -80,7 +80,7 @@ void	ft_algo(t_stack **stack_a)
 			ft_sort_three(stack_a);
 			break ;
 		}
-		ft_ranck(stack_a);
+		ft_rank(stack_a);
 		if ((*stack_a)->rank > ft_lenn(*stack_a) / 2)
 			ft_push_pb(stack_a, &stack_b);
 		else

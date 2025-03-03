@@ -6,7 +6,7 @@
 /*   By: zasoulai <zasoulai@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/03 11:22:34 by zasoulai          #+#    #+#             */
-/*   Updated: 2025/03/01 13:57:06 by zasoulai         ###   ########.fr       */
+/*   Updated: 2025/03/02 12:43:17 by zasoulai         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,7 @@ void	ft_ra(t_stack **stack_a);
 void	ft_algo(t_stack **stack_a);
 void	ft_sort_three(t_stack **stack);
 void	ft_free_stack(t_stack *stack);
-void	ft_ranck(t_stack **stack_a);
+void	ft_rank(t_stack **stack_a);
 void	ft_move_to_top(t_stack **stack_a, t_stack *gol);
 void	ft_move_to_top_b(t_stack **stack_b, t_stack *gol);
 void	ft_move_min_to_top(t_stack **stack_a);
